@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="793.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.iescamp.ppva_fx.PrincipalController">
+   <children>
+      <ImageView accessibleHelp="Accesorios" accessibleRoleDescription="Accesorios" accessibleText="Accesorios" fitHeight="384.0" fitWidth="444.0" layoutX="450.0" layoutY="111.0">
+         <image>
+            <Image url="@imagenes/01.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+      <ImageView accessibleHelp="Ropa" accessibleRoleDescription="Ropa" accessibleText="Ropa" fitHeight="384.0" fitWidth="436.0" layoutX="7.0" layoutY="110.0">
+         <image>
+            <Image url="@imagenes/02.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+      <Label layoutX="45.0" layoutY="615.0" prefHeight="24.0" prefWidth="129.0" text="AYUDA" textOverrun="CLIP">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="629.0" layoutY="611.0" prefHeight="32.0" prefWidth="135.0" text="¡SÍGUENOS!" textOverrun="CLIP">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="txtPreguntasFrecuentes" layoutX="46.0" layoutY="656.0" onMouseEntered="#txtPreguntasFrecuentesMouseEntered" onMouseExited="#txtPreguntasFrecuentesMouseExited" text="Preguntas frecuentes">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor></Label>
+      <Label fx:id="txtTrabajaConNosotros" layoutX="46.0" layoutY="703.0" onMouseEntered="#txtTrabajaConNosotrosMouseEntered" onMouseExited="#txtTrabajaConNosotrosMouseExited" text="Trabaja con nosotros">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor></Label>
+      <Label fx:id="txtQuienesSomos" layoutX="45.0" layoutY="679.0" onMouseEntered="#txtQuienesSomosMouseEntered" onMouseExited="#txtQuienesSomosMouseExited" text="¿Quienes somos?">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor></Label>
+      <ImageView fitHeight="32.0" fitWidth="34.0" layoutX="859.0" layoutY="22.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@imagenes/iconPersona.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+      <TextField layoutX="688.0" layoutY="25.0" promptText="Buscar" />
+      <ImageView fitHeight="100.0" fitWidth="200.0" layoutX="635.0" layoutY="650.0">
+         <image>
+            <Image url="@imagenes/iconRedes.jpg" />
+         </image>
+      </ImageView>
+      <Label layoutX="254.0" layoutY="763.0" text="Política de privacidad" />
+      <Label layoutX="392.0" layoutY="763.0" text="Condiciones generales" />
+      <Label layoutX="538.0" layoutY="763.0" text="Aviso Legal" />
+      <ImageView fitHeight="25.0" fitWidth="25.0" layoutX="623.0" layoutY="30.0">
+         <image>
+            <Image url="@imagenes/lupa.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+      <ImageView fitHeight="65.0" fitWidth="105.0" layoutX="39.0" layoutY="5.0">
+         <image>
+            <Image url="@imagenes/logo.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="384.0" layoutY="762.0" prefHeight="18.0" prefWidth="10.0" text="|" />
+      <Label layoutX="530.0" layoutY="763.0" prefHeight="18.0" prefWidth="10.0" text="|" />
+      <Line endX="900.0000610351562" endY="665.5000610351562" layoutY="94.0" opacity="0.24" startX="-6.5" startY="665.5" />
+      <Label layoutX="80.0" layoutY="507.0" onMouseClicked="#abrirVerMaquinaria" prefHeight="59.0" prefWidth="351.0" text="NO Fungible" textFill="#2e7bc3">
+         <font>
+            <Font name="Corbel Bold" size="48.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Label>
+      <Label layoutX="534.0" layoutY="507.0" prefHeight="59.0" prefWidth="325.0" text="Fungible" textFill="#2e7bc3">
+         <font>
+            <Font name="Corbel Bold" size="48.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Label>
+      <Line endX="900.0000610351562" endY="665.5000610351562" layoutX="-1.0" layoutY="-64.0" opacity="0.24" startX="-6.5" startY="665.5" />
+      <MenuBar layoutX="9.0" layoutY="76.0" prefHeight="24.0" prefWidth="884.0">
+         <menus>
+            <Menu mnemonicParsing="false" text="  Artículos  ">
+               <items>
+                  <MenuItem disable="true" mnemonicParsing="false" text="Alta de artículo" />
+                  <MenuItem disable="true" mnemonicParsing="false" text="Baja de artículo" />
+                  <MenuItem disable="true" mnemonicParsing="false" text="Modificación de artículo" />
+                  <MenuItem mnemonicParsing="false" text="Consultar artículo" />
+               </items>
+            </Menu>
+            <Menu disable="true" mnemonicParsing="false" onAction="#abrirVerClientes" text="  Usuarios  ">
+               <items>
+                  <MenuItem disable="true" mnemonicParsing="false" text="Alta cliente" />
+                  <MenuItem disable="true" mnemonicParsing="false" text="Baja cliente" />
+                  <MenuItem disable="true" mnemonicParsing="false" text="Modificar cliente" />
+                  <MenuItem disable="true" mnemonicParsing="false" text="Consultar cliente" />
+                  <MenuItem disable="true" mnemonicParsing="false" text="Mostrar clientes" />
+               </items>
+            </Menu>
+            <Menu disable="true" mnemonicParsing="false" text="  Reservas  " />
+         </menus>
+         <padding>
+            <Insets bottom="5.0" left="10.0" top="5.0" />
+         </padding>
+      </MenuBar>
+   </children>
+</Pane>

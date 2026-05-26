@@ -1,0 +1,486 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="52088aed-aa96-457f-8791-112aed518f06" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../../Ejer2Exa_25_26/Ejer2Exa_25_26.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Ejer2Exa_25_26/src/Ejer2Exa_25_26.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../HelloWord/HelloWord.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../HolaMundo2/HolaMundo2.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../ObliQ5/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../ObliQ5/.idea/codeStyles/codeStyleConfig.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../ObliQ5/.idea/intellij-javadocs-4.0.1.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../ObliQ5/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../ObliQ5/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../ObliQ5/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../ObliQ5/ObliQ5.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../ObliQ5/src/ObliQ5.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Obli_Q6/Obli_Q6.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Obli_Q6/src/Obli_Q6.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../PPVA/PPVA.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/codeStyles/codeStyleConfig.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/intellij-javadocs-4.0.1.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/iescamp/ppva_fx/HelloApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/iescamp/ppva_fx/Launcher.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/iescamp/ppva_fx/PrincipalController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Ernesto/ProyectoPPVA/ProyectoPPVA.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/.idea/codeStyles/codeStyleConfig.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/.idea/libraries/Proyecto25_26.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/MiProyecto Q10 Act (27-2-2026).iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/.idea/codeStyles/codeStyleConfig.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/.idea/codeStyles/codeStyleConfig.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/.idea/intellij-javadocs-4.0.1.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/PPVA.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/DAO/Articulo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/DAO/ArticuloFungible.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/DAO/ArticuloNoFungible.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/DAO/EquipamientoComunitario.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/DAO/EquipoMaquinaria.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/DAO/Ficheros.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/DAO/HerramientaManual.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/DAO/MaterialConstruccion.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/DAO/ProductoLimpiezaJardineria.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/archivos/archivos.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/listas/ListaArticulos.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/listas/ListaMovimientosCredito.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/listas/ListaReservas.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/listas/ListaUsuarios.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/miLibreria/Utils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/movimientos/MovimientoCredito.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/movimientos/Reserva.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/principal/Proyecto25_26.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/tablas/EstadoReserva.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/tablas/TipoEstado.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/tablas/TipoMovimientoCredito.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/usuarios/Administrador.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/usuarios/Cliente.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/PPVA/src/iescamp/es/usuarios/Usuario.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/Proyecto25_26.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/Articulo.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/ArticuloFungible.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/ArticuloNoFungible.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/EquipamientoComunitario.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/EquipoMaquinaria.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/HerramientaManual.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/MaterialConstruccion.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/ProductoLimpiezaJardineria.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/listas/ListaArticulos.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/listas/ListaMovimientosCredito.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/listas/ListaReservas.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/listas/ListaUsuarios.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/miLibreria/Utils.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/movimientos/MovimientoCredito.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/movimientos/Reserva.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/principal/Proyecto25_26$Respuesta.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/principal/Proyecto25_26.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/tablas/EstadoReserva.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/tablas/TipoEstado.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/tablas/TipoMovimientoCredito.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/usuarios/Administrador.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/usuarios/Cliente.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/usuarios/Usuario.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/out/production/MiProyecto Q10 Act (27-2-2026)/iescamp/es/DAO/Articulo.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/out/production/MiProyecto Q10 Act (27-2-2026)/iescamp/es/listas/ListaReservas.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/out/production/MiProyecto Q10 Act (27-2-2026)/iescamp/es/movimientos/Reserva.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/out/production/MiProyecto Q10 Act (27-2-2026)/iescamp/es/tablas/EstadoReserva.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/out/production/MiProyecto Q10 Act (27-2-2026)/iescamp/es/tablas/TipoEstado.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/out/production/MiProyecto Q10 Act (27-2-2026)/iescamp/es/usuarios/Cliente.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Herrero/MiProyecto Q10/out/production/MiProyecto Q10 Act (27-2-2026)/iescamp/es/usuarios/Usuario.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/.idea/codeStyles/codeStyleConfig.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/.idea/codeStyles/codeStyleConfig.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/.idea/intellij-javadocs-4.0.1.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/PPVA.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/DAO/Articulo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/DAO/ArticuloDigital.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/DAO/ArticuloFungible.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/DAO/ArticuloNoFungible.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/DAO/EquipamientoComunitario.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/DAO/EquipoMaquinaria.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/DAO/HerramientaManual.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/DAO/ManualDigital.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/DAO/MaterialConstruccion.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/DAO/ProductoLimpiezaJardineria.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/ficheros/articulos.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/listas/ListaArticulos.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/listas/ListaMovimientosCredito.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/listas/ListaReservas.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/listas/ListaUsuarios.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/miLibreria/Ficheros.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/miLibreria/Utils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/movimientos/MovimientoCredito.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/movimientos/Reserva.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/principal/Proyecto25_26.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/tablas/EstadoReserva.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/tablas/TipoEstado.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/tablas/TipoMovimientoCredito.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/usuarios/Administrador.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/usuarios/Cliente.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/PPVA/src/iescamp/es/usuarios/Usuario.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/Proyecto25_26 2.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/Proyecto25_26.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/Articulo.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/ArticuloDigital.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/ArticuloFungible.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/ArticuloNoFungible.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/EquipamientoComunitario.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/EquipoMaquinaria.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/HerramientaManual.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/ManualDigital.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/MaterialConstruccion.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/ProductoLimpiezaJardineria.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/ficheros/articulos.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/listas/ListaArticulos.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/listas/ListaMovimientosCredito.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/listas/ListaReservas.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/listas/ListaUsuarios.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/miLibreria/Ficheros.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/miLibreria/Utils.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/movimientos/MovimientoCredito.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/movimientos/Reserva.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/principal/Proyecto25_26.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/tablas/EstadoReserva.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/tablas/TipoEstado.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/tablas/TipoMovimientoCredito.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/usuarios/Administrador.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/usuarios/Cliente.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/usuarios/Usuario.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/._Proyecto25_26" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/._.DS_Store" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/._.idea" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/._PPVA" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/._Proyecto25_26 2.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/._Proyecto25_26.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/._out" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/.idea/._.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/.idea/._codeStyles" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/.idea/._misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/.idea/._modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/.idea/._workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/.idea/codeStyles/._codeStyleConfig.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/._.DS_Store" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/._.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/._.idea" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/._PPVA.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/._src" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/.idea/._.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/.idea/._codeStyles" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/.idea/._intellij-javadocs-4.0.1.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/.idea/._misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/.idea/._modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/.idea/._vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/.idea/._workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/.idea/codeStyles/._codeStyleConfig.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/._.DS_Store" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/._iescamp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/._.DS_Store" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/._es" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/._.DS_Store" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/._DAO" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/._archivos" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/._ficheros" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/._listas" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/._miLibreria" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/._movimientos" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/._principal" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/._tablas" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/._usuarios" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/DAO/._Articulo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/DAO/._ArticuloDigital.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/DAO/._ArticuloFungible.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/DAO/._ArticuloNoFungible.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/DAO/._EquipamientoComunitario.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/DAO/._EquipoMaquinaria.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/DAO/._HerramientaManual.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/DAO/._ManualDigital.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/DAO/._MaterialConstruccion.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/DAO/._ProductoLimpiezaJardineria.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/ficheros/._articulos.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/listas/._ListaArticulos.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/listas/._ListaMovimientosCredito.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/listas/._ListaReservas.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/listas/._ListaUsuarios.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/miLibreria/._Ficheros.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/miLibreria/._Utils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/movimientos/._MovimientoCredito.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/movimientos/._Reserva.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/principal/._Proyecto25_26.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/tablas/._EstadoReserva.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/tablas/._TipoEstado.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/tablas/._TipoMovimientoCredito.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/usuarios/._Administrador.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/usuarios/._Cliente.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/PPVA/src/iescamp/es/usuarios/._Usuario.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/._production" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/._Proyecto25_26" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/._iescamp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/._es" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/._DAO" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/._ficheros" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/._listas" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/._miLibreria" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/._movimientos" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/._principal" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/._tablas" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/._usuarios" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/._Articulo.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/._ArticuloDigital.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/._ArticuloFungible.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/._ArticuloNoFungible.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/._EquipamientoComunitario.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/._EquipoMaquinaria.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/._HerramientaManual.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/._ManualDigital.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/._MaterialConstruccion.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/DAO/._ProductoLimpiezaJardineria.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/ficheros/._articulos.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/listas/._ListaArticulos.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/listas/._ListaMovimientosCredito.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/listas/._ListaReservas.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/listas/._ListaUsuarios.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/miLibreria/._Ficheros.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/miLibreria/._Utils.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/movimientos/._MovimientoCredito.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/movimientos/._Reserva.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/principal/._Proyecto25_26.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/tablas/._EstadoReserva.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/tablas/._TipoEstado.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/tablas/._TipoMovimientoCredito.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/usuarios/._Administrador.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/usuarios/._Cliente.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Igor/Proyecto25_26/__MACOSX/Proyecto25_26/out/production/Proyecto25_26/iescamp/es/usuarios/._Usuario.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Laura/Proyecto_LauraPeris/Proyecto25_26/PPVA/PPVA.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Laura/Proyecto_LauraPeris/Proyecto25_26/Proyecto25_26 2.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Laura/Proyecto_LauraPeris/Proyecto25_26/Proyecto25_26.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Rafa/Proyecto_PPVA_RafaelHoyoGarcia/Proyecto_PPVA/Proyecto_PPVA/PPVA/PPVA.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Rafa/Proyecto_PPVA_RafaelHoyoGarcia/Proyecto_PPVA/Proyecto_PPVA/Proyecto25_26 2.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Rafa/Proyecto_PPVA_RafaelHoyoGarcia/Proyecto_PPVA/Proyecto_PPVA/Proyecto25_26.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Rafa/Proyecto_PPVA_RafaelHoyoGarcia/Proyecto_PPVA/Rafael_Hoyo_Garcia.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Sandra/PPVA_SandraBuenoGil/PPVA/PPVA.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Sandra/PPVA_SandraBuenoGil/Proyecto25_26.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Sandra/PPVA_SandraBuenoGil/Proyecto25_26/PPVA/PPVA.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Sandra/PPVA_SandraBuenoGil/Proyecto25_26/Proyecto25_26 2.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Sandra/PPVA_SandraBuenoGil/Proyecto25_26/Proyecto25_26.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Terren/Proyecto25_26_Daniel_Terren/PPVA/PPVA.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q10/Terren/Proyecto25_26_Daniel_Terren/Proyecto25_26.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q11/TiendaOnLine.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q11/TiendaOnLine_OK.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q5/Ejer_obligatorio_SaraHervásCrespo/Ejer_obligatorio/Ejer_obligatorio.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q5/Ejer_obligatorio_SaraHervásCrespo/__MACOSX/Ejer_obligatorio/._Ejer_obligatorio.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q6/EjercicioTiendaObligatorio_SandraBuenoGil.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q6/ObligatorioQ6/ObligatorioQ6.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q6/sANDRA/EjercicioTiendaObligatorio_SandraBuenoGil.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q7/Almacen/Almacen.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q7/AngelBlat/EjercicioObligatorioAngelBlat/EjercicioObligatorio/EjercicioObligatorio.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q7/Diana/Ob_Q7_Sanchez_Perales_Diana/Ob_Q7/Ob_Q7.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q7/Francisco/Q7/Q7/Q7.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q7/Guesardo/tiendaProductos/tienda/tienda.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q7/Herrero/TiendaObligatorio/TiendaObligatorio.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q7/Hugo/quincena  7/quincena  7.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q7/Igor/quincena7EjObligatorio/__MACOSX/quincena7EjObligatorio/._quincena7EjObligatorio.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q7/Igor/quincena7EjObligatorio/quincena7EjObligatorio.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q7/Igor/quincena7EjObligatorio/quincena7EjObligatorio/quincena7EjObligatorio.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q7/Laura/Ejercicio7Q_LauraPeris/Tienda/Tienda.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q7/Noe/ObligatorioQ7/ObligatorioQ7.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q7/ObliQ7/ObliQ7.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q7/ObliQ7/src/Utilidades/Utils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q7/Ovejero/EjercicioObligatorioQ7/EjercicioObligatorioQ7.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q7/RafaelHoyo/Ejercicio_obligatorio_Q7 - Rafael Hoyo García/Ejercicio_obligatorio_Q7/Ejercicio_obligatorio_Q7.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q7/Terrer/Tienda_Juguetes/Tienda_Juguetes.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q7/martaMateu/Q7_MartaMateu/Q7_MartaMateu.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q7/sandra/EjercicioObligatorio_SandraBuenoGil/EjercicioObligatorio7_SandraBuenoGil/EjercicioObligatorio7_SandraBuenoGil.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/Blat/EjercicioObligatorio_Q8_AngelBlat/EjercicioObligatorio/EjercicioObligatorio.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/Bombilla.java/Bombilla.java.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/Diana/Sanchez_Perales_Diana_ClinicaVeterinaria/ClinicaVeterinaria/ClinicaVeterinaria.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/EjercicioCamion/EjercicioCamion.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/EjercicioCuentaCorriente/EjercicioCuentaCorriente.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/Ernesto/Ejercicio obligatorio - 8 Quincena - Ernesto Gonzalez/Ejercicio obligatorio 8 Quincena.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/Figuras 3/Figuras.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/GestionVeterinaria/GestionVeterinaria.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/Guesardo/POO/POO.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/Guesardo/POO/Prog. Orientada Objetos POO y Listas/Prog. Orientada Objetos POO y Listas..iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/Hoyo/ClinicaVeterinaria-Rafael Hoyo Garcia/ClinicaVeterinaria/ClinicaVeterinaria.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/Igor/quincena8EjObligatorio/__MACOSX/quincena8EjObligatorio/._quincena8EjObligatorio.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/Igor/quincena8EjObligatorio/quincena8EjObligatorio/quincena8EjObligatorio.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/Laura/EjQ8_LauraPeris/ClinicaVeterinaria/ClinicaVeterinaria.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/LauraAngulo/ObligatorioQ8-LauraAngulo/ObligatorioQ8-LauraAngulo/ObligatorioQ8.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/LauraAngulo/ObligatorioQ8-LauraAngulo/__MACOSX/ObligatorioQ8-LauraAngulo/._ObligatorioQ8.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/Marta/MartaMateu_Q8/MartaMateu_Q8.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/Morales/Q8/Q8.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/Noe/ClinicaVeterinaria/ClinicaVeterinaria.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/Ovejero/EjercicioObligatorioQ8/EjercicioObligatorioQ8.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/RectanguloObj.java/RectanguloObj.java.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/Restaurante/Restaurante.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/Sandra/GestionVeterinaria_SandraBuenoGIl/GestionVeterinaria_SandraBuenoGil/GestionVeterinaria_SandraBuenoGil.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/Sheila/Q8Obligatorio/Q8Obligatorio.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/TablaObj/TablaObj.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q8/Terren/ClinicaVeterinaria/ClinicaVeterinaria.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q9/01 LAURA PERIS PASCUAL/MenuRestaurante/MenuRestaurante.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q9/02 NOE MARCO GARCIA/LaCasaDeFuego/LaCasaDeFuego.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q9/03 SANDRA BUENO GIL/EjercicioQ9_CasaDeFuego_SandraBuenoGil/EjercicioQ9_CasaDSeFuego_SandraBuenoGil/EjercicioQ9_CasaDSeFuego_SandraBuenoGil.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q9/04 ANGEL AGUSTI BLAT JOSÉ/EjercicioObligatorioQ9_AngelBlat/EjercicioObligatorio/EjercicioObligatorio.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q9/05 DANIEL TERRÉN ARNAU/MenuRestaurante/MenuRestaurante.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q9/06 DIANA SÁNCHEZ PERALES/Q9_CasaFuego_Diana_Sanchez/CasaFuego/CasaFuego.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q9/07 JOSE VICENTE HERRERO LOPEZ/MenuRestaurante/MenuRestaurante.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q9/08 SERGIO OVEJERO RUIZ/EjercicioObligatorioQ9/EjercicioObligatorioQ9.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q9/09 RAFAEL HOYO GARCIA/Actividad obligatoria Q9 - Rafael Hoyo García/LaCasaDeFuegoT/LaCasaDeFuegoT.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q9/10 ENRIQUE GESUARDO ARA/Restaurante/Restaurante.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q9/11 MARTA MATEU TORIJAS/MartaMateu_Q9/MartaMateu_Q9.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q9/12 ERNESTO GONZÁLEZ ABAD/Ejercicio obligatorio - 9 Quincena - Ernesto Gonzalez/ejercicio obligatorio Q9.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q9/13 IGOR OLKHOV/quincena-9-ej-obligatorio-igor-olkhov/__MACOSX/quincena-9-ej-obligatorio-igor-olkhov/._quincena-9-ej-obligatorio-igor-olkhov.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q9/13 IGOR OLKHOV/quincena-9-ej-obligatorio-igor-olkhov/quincena-9-ej-obligatorio-igor-olkhov/quincena-9-ej-obligatorio-igor-olkhov.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q9/15 LAURA ANGULO GÓMEZ/ObligatorioQ9-LauraAngulo/ObligatorioQ9-LauraAngulo/MenuRestaurante/MenuRestaurante.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q9/15 LAURA ANGULO GÓMEZ/ObligatorioQ9-LauraAngulo/ObligatorioQ9-LauraAngulo/ObligatorioQ9.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q9/15 LAURA ANGULO GÓMEZ/ObligatorioQ9-LauraAngulo/__MACOSX/ObligatorioQ9-LauraAngulo/._ObligatorioQ9.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Q9/15 LAURA ANGULO GÓMEZ/ObligatorioQ9-LauraAngulo/__MACOSX/ObligatorioQ9-LauraAngulo/MenuRestaurante/._MenuRestaurante.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../enum/EjemploEnum01/EjemploEnum01.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../enum/EjemploEnum02/EjemploEnum02.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../enum/EjemploEnum03/EjemploEnum03.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../enum/EjemploEnum04/EjemploEnum04.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../01_HolaMundo/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../01_HolaMundo/.idea/misc.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="FxmlFile" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;jadiazalejoedu&quot;
+  }
+}</component>
+  <component name="GithubDefaultAccount">
+    <option name="defaultAccountId" value="c6c0ad45-b15b-4759-9a00-614ed58a30cb" />
+  </component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/jadiazalejoedu/EjerJava_2025_26.git&quot;,
+    &quot;accountId&quot;: &quot;c6c0ad45-b15b-4759-9a00-614ed58a30cb&quot;
+  }
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectCodeStyleSettingsMigration">
+    <option name="version" value="2" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="3BTYTN9IWg613KxleKlahc62ydY" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.HelloApplication.executor": "Run",
+    "Application.Launcher.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/adminroot/Escritorio/EjerJava_2025_26/Proyecto25_26/PPVA_FX_BBDD",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/main/java/principal" />
+      <recent name="$PROJECT_DIR$/src/main/java" />
+      <recent name="$PROJECT_DIR$/src/main/resources/com/iescamp/ppva_fx" />
+      <recent name="$PROJECT_DIR$/src/main/resources/com/iescamp/ppva_fx/imagenes" />
+      <recent name="$PROJECT_DIR$/src/main/java/com/iescamp/ppva_fx" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/main/java" />
+      <recent name="$PROJECT_DIR$/src/main/java/com/iescamp/ppva_fx" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="com.iescamp.ppva_fx" />
+      <recent name="" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Launcher" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.iescamp.ppva_fx.Launcher" />
+      <module name="PPVA_FX" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.iescamp.ppva_fx.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Launcher" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="52088aed-aa96-457f-8791-112aed518f06" name="Changes" comment="" />
+      <created>1774514535606</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1774514535606</updated>
+    </task>
+    <servers />
+  </component>
+</project>
